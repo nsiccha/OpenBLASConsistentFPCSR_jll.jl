@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "prepared_at": "2026-12-12T21:39:34Z",
+  "line": {
+    "repo": "nsiccha/OpenBLASConsistentFPCSR_jll.jl",
+    "ref": "dogfood",
+    "sha": "b40574346619a5867188aac334b8543eb47edbdb"
+  },
+  "upstream": {
+    "repo": "JuliaBinaryWrappers/OpenBLASConsistentFPCSR_jll.jl",
+    "ref": "main",
+    "sha": "f6679e51c9662443b0989ab3a848b9b07ef5b63a"
+  },
+  "problems": [
+    {
+      "id": "julia-110",
+      "title": "Use OpenBLAS with consistent floating-point control on Julia 1.10",
+      "summary": "The registered wrapper requires Julia 1.11. The fork allows Julia 1.10 to select the same OpenBLAS artifacts.",
+      "role": "fix",
+      "upstream_refs": [],
+      "draft": null,
+      "fix": {
+        "originals": [
+          "b40574346619a5867188aac334b8543eb47edbdb"
+        ],
+        "commits": []
+      },
+      "depends_on": [],
+      "requires": [],
+      "validation": [
+        {
+          "base": "b40574346619a5867188aac334b8543eb47edbdb",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load OpenBLASConsistentFPCSR_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "OpenBLASConsistentFPCSR_jll 0.3.34+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        },
+        {
+          "base": "b40574346619a5867188aac334b8543eb47edbdb",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load OpenBLASConsistentFPCSR_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "OpenBLASConsistentFPCSR_jll 0.3.34+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        }
+      ]
+    }
+  ]
+}
